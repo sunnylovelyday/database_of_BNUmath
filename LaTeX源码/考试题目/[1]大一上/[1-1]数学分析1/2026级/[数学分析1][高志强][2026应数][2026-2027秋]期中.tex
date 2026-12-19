@@ -1,0 +1,78 @@
+\documentclass[UTF8,zihao=5]{ctexart}
+\usepackage[a4paper,margin=1.9cm]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{plain}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\begin{document}
+\begin{center}
+{\large 北京师范大学 2026--2027 学年第一学期期中考试试卷（A卷）}\\[0.3em]
+数学分析\quad 任课教师：高志强\quad 2026级应数\\
+卷面总分：100分\quad 考试时长：100分钟\quad 闭卷
+\end{center}
+
+考试要求：
+
+1. 写清答题根据，无支持的结论将被扣除分数；
+
+2. 雷同答题所得分数为应得分数除以雷同卷子数。
+
+一、（20分）设函数 $f$ 定义在 $\mathbb R$ 上。
+
+（1）叙述 $f$ 在 $a\in\mathbb R$ 点有极限的 $\varepsilon$--$\delta$ 定义。
+
+（2）叙述 $f$ 在 $a\in\mathbb R$ 点处局部有界的定义。
+
+（3）证明：如果 $f$ 在 $a\in\mathbb R$ 点极限存在，则 $f$ 在 $a\in\mathbb R$ 点处局部有界。
+
+（4）证明：如果 $f$ 在有界闭区间 $[a,b]\subset\mathbb R$ 上处处有极限，则 $f$ 在 $[a,b]$ 上有界。
+
+二、（40分）计算极限：
+\[
+\begin{array}{ll}
+1.\ \displaystyle\lim_{x\to0}\frac{\sqrt{1+x^4}-1}{1-\cos^2x},
+&
+2.\ \displaystyle\lim_{x\to-\infty}x\sin\left(\frac2{\sqrt{x^2+1}}\right),
+\\[1.2em]
+3.\ \displaystyle\lim_{n\to\infty}\sqrt[n]{1+2^n+3^n},
+&
+4.\ \displaystyle\lim_{n\to\infty}
+\left(\frac{1+3^{1/n}+9^{1/n}}3\right)^n,
+\\[1.2em]
+5.\ \displaystyle\lim_{x\to+\infty}
+\frac{(x-20)^{19}(2x-50)^{2007}}{(3x-100)^{2026}},
+&
+6.\ \displaystyle\lim_{n\to+\infty}
+\sum_{k=1}^n\frac{k}{n^2+n+k},
+\\[1.2em]
+7.\ \displaystyle\lim_{n\to\infty}
+\left(\frac12+\frac3{2^2}+\cdots+\frac{2n-1}{2^n}\right),
+&
+8.\ \displaystyle\lim_{n\to+\infty}n\sin\left(\sqrt{4n^2+1}\,\pi\right).
+\end{array}
+\]
+
+三、（10分）设 $0<a<1$，令 $x_1=\dfrac a2$，
+$x_{n+1}=\dfrac a2+\dfrac{x_n^2}{2}$（$n\geq1$）。证明 $\{x_n\}$ 收敛，并求极限。
+
+四、（10分）设 $0<x_1<1/q$（$0<q\leq1$），并且
+$x_{n+1}=x_n(1-qx_n)$（$n\in\mathbb N^*$）。求证
+$\displaystyle\lim_{n\to\infty}nx_n=1/q$。
+
+五、（10分）设 $\{x_n\}$ 是无穷小数列，用 $\varepsilon$--$N$ 定义证明
+$\displaystyle\lim_{n\to+\infty}\dfrac{2-x_n}{2+x_n}=1$。
+
+六、（10分）设映射 $f\colon\mathbb R\to\mathbb R$ 在区间 $(a,b)\subset\mathbb R$ 上不恒为 $0$。
+
+（1）证明：
+\[
+\bigcup_{n=1}^{\infty}\left\{x\in(a,b):|f(x)|\geq\frac1n\right\}
+=\{x\in(a,b):f(x)\ne0\}.
+\]
+
+（2）若还假定：对任意 $\{x_n\}\subset(a,b)$，如果 $\{x_n\}$ 收敛于 $[a,b]$ 中的点，则
+$\lim_{n\to\infty}f(x_n)=0$。试证明：集合 $\{x\in(a,b):f(x)\ne0\}$ 至多可数。
+
+附加题：设正数列 $\{a_n\}_{n\geq1}$ 满足条件
+$a_{n+2}\leq\dfrac{a_{n+1}+a_n}{2}$。证明极限 $\lim_{n\to\infty}a_n$ 存在。
+\end{document}

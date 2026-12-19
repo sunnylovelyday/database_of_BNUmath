@@ -1,0 +1,71 @@
+\documentclass[UTF8,zihao=5]{ctexart}
+\usepackage[a4paper,margin=1.9cm]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{plain}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\begin{document}
+\begin{center}
+{\large 北京师范大学 2024--2025 学年第一学期期中考试试卷}\\[0.3em]
+课程名称：常微分方程\quad 数学与应用数学专业\quad 2023级\\
+卷面总分：100分\quad 考试时长：100分钟\quad 开卷
+\end{center}
+
+1.（20分，每小题5分）判断下列命题是否正确（不用叙述理由）。
+
+（1）已知 $y=y_0(x)$ 是一阶非齐次线性微分方程的解。若 $y_1(x),y_2(x)$ 是这个方程的不同于 $y_0(x)$ 的两个解，则
+\[
+\frac{y_1(x)-y_0(x)}{y_2(x)-y_0(x)}=C\text{（常数）}.
+\]
+
+（2）设 $x=\phi(t),p=\psi(t)$ 满足 $F(x,p)=0$。则隐式微分方程 $F\!\left(x,\dfrac{dy}{dx}\right)=0$ 有通解
+\[
+x=\phi(t),\qquad y=\int\frac{\phi'(t)}{\psi(t)}\,dt+C.
+\]
+
+（3）设矩阵（方阵）函数 $A(x)$ 可导。则
+\[
+\frac{d}{dx}\bigl(A(x)A(x)\bigr)=2A(x)\frac{dA(x)}{dx}.
+\]
+
+（4）设 $n\times n$ 矩阵函数 $A(x)$ 在 $(a,b)$ 上连续，$a<\tau<b$，$\Phi(x),\Psi(x)$ 是齐次线性微分方程组
+\[
+\frac{dy}{dx}=A(x)y,\qquad a<x<b
+\]
+的两个基解矩阵。则 $\Phi(x)\Phi^{-1}(\tau)=\Psi(x)\Psi^{-1}(\tau)$。
+
+2.（20分，每小题5分）简答题（只写出结果，不需给出证明）。
+
+（1）设 $u=u(x)$ 满足微分方程 $u''+a(x)u'+b(x)u=0$。令 $y(x)=-\dfrac{u'(x)}{u(x)}$。写出 $y=y(x)$ 满足的微分方程。
+
+（2）已知 $e^{xy}$ 是微分方程 $P(x,y)\,dx+Q(x,y)\,dy=0$ 的一个积分因子，则
+\[
+\frac{\dfrac{\partial P}{\partial y}-\dfrac{\partial Q}{\partial x}}{xP-yQ}
+=\underline{\hspace{3em}}.
+\]
+
+（3）设齐次线性微分方程组 $\dfrac{dy}{dx}=A(x)y$ 有基解矩阵
+$\Phi(x)=\begin{pmatrix}x&1\\1&x\end{pmatrix}$，则 $A(x)=\underline{\hspace{3em}}$。
+
+（4）设 $n\times n$ 矩阵函数 $A(x)$ 和向量函数 $f(x)$ 在 $(a,b)$ 上连续，$\Phi(x)$ 是齐次线性微分方程组
+$\dfrac{dy}{dx}=A(x)y$（$a<x<b$）的基解矩阵，$\phi(x)=\Phi(x)C(x)$ 是非齐次线性微分方程组
+$\dfrac{dy}{dx}=A(x)y+f(x)$（$a<x<b$）的解，其中 $C(x)$ 是向量函数。则 $C'(x)=\underline{\hspace{3em}}$。
+
+\newpage
+3.（15分）解微分方程 $(xy+1)y\,dx-x\,dy=0$。
+
+4.（15分）解微分方程 $x^2yy''=(xy'-y)^2$。
+
+5.（15分）解常系数齐次线性微分方程组
+\[
+\frac{dy}{dx}=\begin{pmatrix}2&-1&2\\1&0&2\\-2&1&-1\end{pmatrix}y,
+\qquad y=\begin{pmatrix}y_1\\y_2\\y_3\end{pmatrix}.
+\]
+
+6.（15分）设 $A$ 是 $n\times n$ 矩阵，$y=e^{\lambda x}P(x)$ 是常系数齐次线性微分方程组 $\dfrac{dy}{dx}=Ay$ 的解，其中 $\lambda$ 是常数，$P(x)$ 是 $n$ 维向量函数，其每个分量是 $x$ 的多项式，这些多项式的最高次数为 $k$。证明：
+\[
+e^{\lambda x}P(x),\ e^{\lambda x}\frac{dP(x)}{dx},\ \ldots,\
+e^{\lambda x}\frac{d^kP(x)}{dx^k}
+\]
+是该方程组的 $k+1$ 个线性无关的解。
+\end{document}

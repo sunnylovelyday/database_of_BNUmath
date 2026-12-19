@@ -1,0 +1,79 @@
+\documentclass[UTF8,zihao=5]{ctexart}
+\usepackage[a4paper,margin=1.9cm]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{plain}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\begin{document}
+\begin{center}
+{\large 数学分析1期末试题（23hhy，依原文件名）}
+\end{center}
+
+1.（15分）计算下列不定积分：
+\[
+(1)\ \int\frac{x^2+2}{\sqrt{x}}\,dx;\qquad
+(2)\ \int\ln(1+x)\,dx;\qquad
+(3)\ \int\frac{\sin^2x}{\cos2x+1}\,dx.
+\]
+
+2.（10分）给出下列函数 $y=y(x)$ 在 $x=0$ 带皮亚诺余项的3阶泰勒公式。
+
+（1）$y=y(x)$ 是函数 $f$ 的原函数，$f$ 在 $x=0$ 带皮亚诺余项的2阶泰勒公式为
+\[
+f(x)=-1-\frac{x^2}{2}+o(x^2)\quad(x\to0),\qquad y(0)=\frac\pi2.
+\]
+
+（2）$y=y(x)$ 是由方程 $\arctan\dfrac{x}{y}=\ln\sqrt{x^2+y^2}$ 在点 $(0,1)$ 附近确定的隐函数。
+
+3.（15分）计算下列函数极限：
+\begin{align*}
+(1)\;&\lim_{x\to0}(1+\cos x)^x;\\
+(2)\;&\lim_{x\to+\infty}x\bigl(\sqrt{x^2+3x}-\sqrt{x^2+x}-1\bigr);\\
+(3)\;&\lim_{x\to0}\left(\frac{e^x+e^{2x}+\cdots+e^{nx}}{n}\right)^{1/x}.
+\end{align*}
+
+4.（20分）设
+\[
+f(x)=\begin{cases}
+\arctan\dfrac{x+1}{x-1},&x\ne1,\\
+0,&x=1.
+\end{cases}
+\]
+（1）给出函数 $f$ 的连续区间；如果有间断点，指出间断点及其类型。
+
+（2）求函数 $f$ 的一阶导函数 $f'$ 和二阶导数 $f''$。
+
+（3）讨论函数 $f$ 的增减性、凸凹性和渐近性，并画函数 $f$ 的图像。
+
+5.（10分）叙述拉格朗日微分中值定理，并举一例展现其应用。
+
+\newpage
+6.（10分）
+
+（1）叙述函数 $f$ 在区间 $I\subset\mathbb R$ 上一致连续的定义；
+
+（2）设函数 $f$ 在区间 $[0,+\infty)$ 上连续，$\lim_{n\to+\infty}f(\sqrt n)=0$。证明：$\lim_{x\to+\infty}f(x)$ 存在的充分必要条件是 $f$ 在 $[0,+\infty)$ 上一致连续。
+
+7.（5分）设 $F(x)=f(x)-g(x)$，且 $f$ 和 $g$ 均为有界闭区间 $[a,b]$ 上的单调递增函数。如果 $F([a,b])$ 为区间，即 $F$ 在 $[a,b]$ 上具有介值性，证明：$F$ 在 $[a,b]$ 上连续。
+
+8.（5分）设函数 $f$ 在区间 $[0,+\infty)$ 上二阶可导，且 $|f''|<|f|$。如果 $f(0)=f'(0)=0$，证明 $f\equiv0$。
+
+附加题1.（5分）证明函数方程
+\[
+f(f(x))=-x^3+\sin\bigl(x^2+\ln(1+x^2)\bigr)
+\]
+不存在连续解 $f\in C(\mathbb R)$。
+
+附加题2.（10分）设函数 $f$ 是定义在区间 $I\subset\mathbb R$ 上的函数。函数得勒让德变换是函数
+\[
+f^*(t)=\sup_{x\in I}\bigl(tx-f(x)\bigr).
+\]
+证明：
+
+（1）集合 $I^*:=\{t:f^*(t)\in\mathbb R\}$ 或者是空集，或者是单点集，或者是区间，此时 $f^*$ 必为 $I^*$ 上的凸函数。
+
+（2）如果 $f$ 是 $I$ 上的凸函数，则 $I^*$ 不空，且
+\[
+(f^*)^*(x)=\sup_{t\in I^*}\bigl(xt-f^*(t)\bigr)=f(x),\qquad\forall x\in I.
+\]
+\end{document}

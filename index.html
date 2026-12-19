@@ -14,13 +14,15 @@
 <script>
 'use strict';
 const repo='https://github.com/sunnylovelyday/database_of_BNUmath/raw/refs/heads/main/';
+const localPreview=['localhost','127.0.0.1','[::1]'].includes(location.hostname);
 let files=[],category='';
 const expanded=new Set();
 const $=id=>document.getElementById(id);
 function fileLink(f){
  const row=document.createElement('article');row.className='file';
  const info=document.createElement('div'),h=document.createElement('h3'),a=document.createElement('a');
- a.href=(/\.pdf$/i.test(f.name)?'./':repo)+f.path.split('/').map(encodeURIComponent).join('/');a.textContent=f.name;h.append(a);
+ const isPdf=/\.pdf$/i.test(f.name),path=f.path.split('/').map(encodeURIComponent).join('/');
+ a.href=(isPdf||localPreview?'./':repo)+path;a.textContent=f.name;h.append(a);
  const meta=document.createElement('div');meta.className='meta';
  meta.textContent=(f.size<1048576?(f.size/1024).toFixed(0)+' KB':(f.size/1048576).toFixed(1)+' MB');
  info.append(h,meta);

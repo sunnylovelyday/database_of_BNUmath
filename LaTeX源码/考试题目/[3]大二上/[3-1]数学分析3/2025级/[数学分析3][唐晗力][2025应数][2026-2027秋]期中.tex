@@ -1,0 +1,81 @@
+\documentclass[UTF8,zihao=5]{ctexart}
+\usepackage[a4paper,margin=1.9cm]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{plain}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\begin{document}
+\begin{center}
+{\large 北京师范大学 2026--2027 学年第一学期期中考试试卷}\\[0.3em]
+数学分析 III\quad 任课教师：唐晗力\quad 2025级应数\\
+卷面总分：105分\quad 考试时长：100分钟\quad 闭卷
+\end{center}
+
+（注：计算或推导每一步都必须有依据，但不得直接引用书中的习题及课外书。）
+
+一、（15分）设
+\[
+F(u,v,w,x,y)=uy+vx+w+x^2,\qquad
+G(u,v,w,x,y)=uvw+x+y+1,
+\]
+且 $P_0=(u,v,w,x,y)=(2,1,0,-1,0)$ 满足 $F(P_0)=G(P_0)=0$。
+
+（1）证明：在 $(u,v,w)=(2,1,0)$ 的某一邻域内，方程组 $F=0,G=0$ 能确定唯一一对连续可微函数
+\[
+x=f(u,v,w),\qquad y=g(u,v,w).
+\]
+
+（2）求 Jacobi 矩阵 $\left.\dfrac{\partial(f,g)}{\partial(u,v,w)}\right|_{P_0}$。
+
+二、（10分）求圆柱面 $x^2+y^2=a^2$ 与马鞍面 $bz=xy$ 的夹角。
+
+三、（10分）抛物面 $z=x^2+y^2$ 被平面 $x+y+z=1$ 截成一椭圆，求原点到该椭圆的最近距离与最远距离。
+
+四、（35分）完成下列计算及证明：
+
+（1）计算三重积分
+\[
+I=\iiint_{\Omega}z^2\,dx\,dy\,dz,\qquad
+\Omega=\{(x,y,z):x^2+y^2+z^2\leq4,\ z\geq\sqrt{x^2+y^2}\}.
+\]
+
+
+（2）计算二重积分 $\displaystyle\iint_D y\,dx\,dy$，其中 $D$ 为摆线的一拱
+\[
+x=a(t-\sin t),\qquad y=a(1-\cos t)\quad(0\leq t\leq2\pi)
+\]
+与 $x$ 轴所围区域。
+
+（3）设 $a^2+b^2\ne0$，函数 $f$ 为一元连续函数。证明：
+\[
+\iint_{x^2+y^2\leq1}f(ax+by+c)\,dx\,dy
+=2\int_{-1}^{1}\sqrt{1-u^2}\,f\bigl(u\sqrt{a^2+b^2}+c\bigr)\,du.
+\]
+
+\newpage
+五、（15分）设 $\alpha\in\mathbb R$，讨论广义二重积分
+\[
+I_\alpha=\int_0^\infty\int_0^\infty\frac{1}{(1+x+y)^\alpha}\,dy\,dx
+\]
+的敛散性；当积分收敛时，求出其值。
+
+六、（10分）设 $n$ 为正整数，令
+\[
+Q_n=[0,1]^n=\{(x_1,\ldots,x_n)\in\mathbb R^n:0\leq x_j\leq1,\ j=1,\ldots,n\}.
+\]
+对于任意 $s=(s_1,\ldots,s_n),t=(t_1,\ldots,t_n)\in Q_n$，记
+\[
+|s-t|=\sqrt{(s_1-t_1)^2+\cdots+(s_n-t_n)^2}.
+\]
+证明：存在与 $n$ 无关的正常数 $c_1,c_2>0$，使得对所有 $n\in\mathbb N^+$，
+\[
+c_1\sqrt n\leq\int_{Q_n}\left(\int_{Q_n}|s-t|\,dt_1\,dt_2\cdots dt_n\right)
+ds_1\,ds_2\cdots ds_n\leq c_2\sqrt n.
+\]
+
+七、（10分）证明：
+
+（1）正交变换将内点映成内点，将边界点映成边界点；
+
+（2）正交变换将可测体积集映成可测体积集。
+\end{document}

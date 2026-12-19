@@ -1,0 +1,35 @@
+\documentclass[UTF8,zihao=-4]{ctexart}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.8em}
+\begin{document}
+\begin{center}
+{\Large 泛函分析期中考试卷}\\[0.4em]
+熊金钢\quad 2024级全体\quad 2026--2027学年秋季\\
+开卷\quad 100分钟
+\end{center}
+
+1.（20分）设 $H$ 是 Hilbert 空间，$M,N$ 都是 $H$ 的闭子空间，且 $M\perp N$。证明：
+\[
+M+N=\{u+v\mid u\in M,\ v\in N\}
+\]
+仍是闭子空间。
+
+2.（20分）$C[0,1]$ 赋予上确界范数，令 $g_n(t)=\sin(nt)$，$n=1,2,\ldots$。判断集合 $\{g_n\}$ 是否列紧，并给出严格理由。
+
+3.（20分）在 $C^1[0,1]$ 上定义两个范数：
+\[
+\|f\|_1=\max_{t\in[0,1]}|f(t)|,\qquad
+\|f\|_2=\max_{t\in[0,1]}|f(t)|+\max_{t\in[0,1]}|f'(t)|.
+\]
+判断这两个范数是否等价，证明你的结论。
+
+4.（20分）设 $(X,\rho)$ 完备，$\{F_n\}$ 是 $X$ 中一列非空递减闭集，且 $\operatorname{diam}(F_n)\to0$。证明 $\bigcap_{n=1}^{\infty}F_n$ 恰含一点。
+
+5.（20分）设 $(X,\rho)$ 完备，$T\colon X\to X$ 是压缩映射，压缩常数 $\alpha\in(0,1)$，$x^*$ 是不动点。取初值 $x_0$，迭代 $x_{n+1}=Tx_n$。证明：
+\[
+\rho(x_n,x^*)\leq \frac{\alpha^n}{1-\alpha}\rho(x_1,x_0).
+\]
+\end{document}

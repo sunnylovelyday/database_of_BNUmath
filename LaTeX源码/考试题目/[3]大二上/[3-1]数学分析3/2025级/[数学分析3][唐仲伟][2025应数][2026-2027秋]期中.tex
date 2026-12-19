@@ -1,0 +1,92 @@
+\documentclass[UTF8,zihao=5]{ctexart}
+\usepackage[a4paper,margin=1.9cm]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{plain}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+\begin{document}
+\begin{center}
+{\large 北京师范大学 2026--2027 学年第一学期期中考试试卷（A卷）}\\[0.3em]
+数学分析（3）\quad 任课教师：唐仲伟\quad 2025级应数\\
+卷面总分：100分\quad 考试时长：100分钟\quad 闭卷
+\end{center}
+
+一、计算题（共48分，每题8分）
+
+1. 设 $\mathbb Q$ 是有理数集，考虑下面的二元函数
+\[
+f(x,y)=\begin{cases}
+x+y,&(x,y)\in\mathbb Q^2,\\
+0,&(x,y)\notin\mathbb Q^2.
+\end{cases}
+\]
+计算 $f$ 在 $\mathbb R^2$ 中的连续点集与间断点集。
+
+2. 计算函数 $f(x,y)=\dfrac{2xy}{x^2+y^2}$（其中 $(x,y)\ne(0,0)$）在原点的二重极限与两个累次极限。
+
+3. 设 $f(x,y)=x^2-xy+y^2$。计算 $f$ 在点 $(1,1)$ 沿与 $x$ 轴正向夹角为 $\alpha$ 的单位方向 $v$ 的方向导数，并求方向导数的最大值、最小值及相应方向，以及方向导数为零的方向。
+
+4. 设方程组
+\[
+\begin{cases}
+x=u+v,\\
+y=u^2+v^2,\\
+z=u^3+v^3
+\end{cases}
+\]
+给出一张参数曲面。请计算在 $xOy$ 平面上哪些点的邻域内，上述方程组能确定隐函数 $z=f(x,y)$？并求出 $f_x,f_y$。
+
+5. 求曲面 $z=2x^2+4y^2$ 在点 $P_0=(2,1,12)$ 处的切平面方程与法线方程。
+
+6. 设函数
+\[
+f(x,y,z)=\frac{x^4+y^4+z^4}{\sqrt{x^2+y^2+z^2}},\qquad (x,y,z)\ne(0,0,0).
+\]
+记 $P=(1,2,2)$，求
+\[
+A=\left(x\frac{\partial f}{\partial x}+y\frac{\partial f}{\partial y}
++z\frac{\partial f}{\partial z}\right)\bigg|_P
+\]
+以及
+\[
+B=\left(x^2\frac{\partial^2f}{\partial x^2}
++y^2\frac{\partial^2f}{\partial y^2}
++z^2\frac{\partial^2f}{\partial z^2}
++2xy\frac{\partial^2f}{\partial x\partial y}
++2xz\frac{\partial^2f}{\partial x\partial z}
++2yz\frac{\partial^2f}{\partial y\partial z}\right)\bigg|_P.
+\]
+
+\newpage
+二、证明题（共52分，每题10分，最后一题12分）
+
+7. 设数值函数 $f\colon\mathbb R^n\to\mathbb R$ 在 $\mathbb R^n$ 上连续。对任意 $c\in\mathbb R$，证明集合
+\[
+G_c=\{x\in\mathbb R^n:f(x)>c\},\qquad
+F_c=\{x\in\mathbb R^n:f(x)\geq c\}
+\]
+分别是 $\mathbb R^n$ 中的开集与闭集。
+
+8. 设数值函数 $f(x,y)$ 在矩形域 $I=[a,b]\times[c,d]\subset\mathbb R^2$ 上两个一阶偏导数处处存在且有界。证明：$f$ 在 $I$ 上一致连续。
+
+9. 设 $D\subset\mathbb R^n$ 非空，定义
+\[
+\rho(a,D)=\inf_{x\in D}\|a-x\|,\qquad a\in\mathbb R^n.
+\]
+证明 $\rho(a,D)=0$ 当且仅当 $a\in\overline D$。
+
+10. 设 $G\subset\mathbb R^n$ 为开集，$f\colon G\to\mathbb R^n$ 为 $C^1$ 映射，$K\subset G$ 为紧集，$y_0\in\mathbb R^n$。假设对每个满足 $f(x)=y_0$ 的 $x\in K$，都有 $\det f'(x)\ne0$。证明方程 $f(x)=y_0$ 在 $K$ 中至多有有限个解。
+
+11. 设二元函数
+\[
+f(x,y)=\begin{cases}
+(x^2+y^2)\sin\dfrac{1}{x^2+y^2},&(x,y)\ne(0,0),\\
+0,&(x,y)=(0,0).
+\end{cases}
+\]
+证明：
+
+（1）$f$ 在原点可微；
+
+（2）$f_x,f_y$ 在原点均不连续。
+\end{document}

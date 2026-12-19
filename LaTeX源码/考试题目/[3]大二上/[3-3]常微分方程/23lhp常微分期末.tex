@@ -1,0 +1,68 @@
+\documentclass[UTF8,zihao=5]{ctexart}
+\usepackage[a4paper,margin=1.9cm]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{plain}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\begin{document}
+\begin{center}
+{\large 北京师范大学 2023--2024 学年第一学期期末考试试卷（A卷）}\\[0.3em]
+课程名称：常微分方程\quad 数学与应用数学专业\quad 2022级\\
+卷面总分：100分\quad 考试时长：120分钟\quad 闭卷
+\end{center}
+
+1.（25分，每小题5分）判断下列命题是否正确（不用叙述理由）。
+
+（1）若 $\alpha+i\beta$ 不是特征方程
+\[
+F(\lambda)=\lambda^n+a_1\lambda^{n-1}+\cdots+a_{n-1}\lambda+a_n=0
+\]
+的根，则方程
+\[
+y^{(n)}+a_1y^{(n-1)}+\cdots+a_{n-1}y'+a_ny=e^{\alpha x}\cos\beta x
+\]
+有如下形式的特解：$\phi^*(x)=Ce^{\alpha x}\cos\beta x$，其中 $C$ 是常数。
+
+（2）存在方程 $y'''=x+y^2$ 的两个解，它们的图形在 $(x,y)$ 平面上的某一点 $(x_0,y_0)$ 相切。
+
+（3）存在有限区间 $(a,b)$ 与平面上的点 $(x_0,y_0)$，使得 $(a,b)$ 是初值问题
+\[
+\frac{dy}{dx}=(y^2-2y-3)e^{(x+y)^2},\qquad y(x_0)=y_0
+\]
+的解的最大存在区间。
+
+（4）设系统 $\dfrac{dx}{dt}=f(x)$ 有一个解 $\phi(t)$，当 $t\to+\infty$ 时满足 $\phi(t)\to c$，其中 $f$ 连续可微，则 $c$ 是此系统的平衡点。
+
+（5）设 $y(x)$ 是方程 $y''-x^2y=0$ 的非零解。若 $y(x)$ 是奇函数，则 $y'(0)\ne0$。
+
+2.（20分，每小题5分）简答题（只写出结果，不需给出证明）。
+
+（1）设 $y_1,y_2$ 是微分方程 $xy''+2y'+xe^xy=0$ 的解，且它们的 Wronski 行列式 $W(x)=W[y_1,y_2](x)$ 满足 $W(1)=2$，则 $W(5)=\underline{\hspace{3em}}$。
+
+（2）写出微分方程 $y^{(5)}+2y'''+y'=0$ 的通解。
+
+（3）写出方程 $y=2xy'+\dfrac12x^2+(y')^2$ 的奇解。
+
+（4）写出方程组
+\[
+\frac{dx}{dt}=y-x^2-x,\qquad \frac{dy}{dt}=3x-x^2-y
+\]
+的具有渐近稳定性的平衡点。
+
+3.（15分）解微分方程 $x^2y''-xy'+2y=x\ln x$。
+
+4.（15分）设 $y=\phi(x,y_0)$ 是初值问题
+\[
+\frac{dy}{dx}=y+y^2+xy^3,\qquad y(2)=y_0
+\]
+的解，求 $\left.\dfrac{\partial y}{\partial y_0}\right|_{y_0=0}$。
+
+5.（15分）求方程 $\dfrac{d^3x}{dt^3}+x=\cos t$ 的周期解，并研究它的稳定性。
+
+6.（10分）考虑 Lorenz 方程组
+\[
+\frac{dx}{dt}=a(y-x),\qquad \frac{dy}{dt}=cx-xz-y,\qquad
+\frac{dz}{dt}=xy-bz,
+\]
+其中 $a,b,c$ 是正常数。证明：当 $c<1$ 时，零解是渐近稳定的。
+\end{document}

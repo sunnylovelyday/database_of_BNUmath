@@ -1,0 +1,60 @@
+\documentclass[UTF8,zihao=5]{ctexart}
+\usepackage[a4paper,margin=1.8cm]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\begin{document}
+\begin{center}
+{\large 北京师范大学 2026--2027 学年第一学期期中考试试题}\\[0.3em]
+代数学基础 I\quad 任课教师：王恺顺\quad 2026级励耘卓师\\
+卷面总分：75分\quad 考试时长：100分钟\quad 闭卷
+\end{center}
+
+一、（10分）对 $n$ 阶方阵 $X=(x_{ij})$ 和 $Y$，令
+\[
+X\otimes Y=
+\begin{pmatrix}
+x_{11}Y&x_{12}Y&\cdots&x_{1n}Y\\
+x_{21}Y&x_{22}Y&\cdots&x_{2n}Y\\
+\vdots&\vdots&\ddots&\vdots\\
+x_{n1}Y&x_{n2}Y&\cdots&x_{nn}Y
+\end{pmatrix}.
+\]
+证明对任意 $n$ 阶方阵 $A,B,C,D$，有 $(A\otimes B)(C\otimes D)=(AC)\otimes(BD)$。
+
+二、（15分）设 $\sigma=(1\ 2\ \cdots\ n)$，$\tau\in S_n$ 满足 $\tau\sigma=\sigma\tau$。证明 $\tau=\sigma^{\tau(1)-1}$。
+
+三、（10分）设 $A$ 是 $n$ 阶方阵，$A^{\mathsf T}$ 是 $A$ 的转置。证明 $|A^{\mathsf T}|=|A|$。
+
+四、（10分）设 $4$ 阶方阵
+\[
+A=\begin{pmatrix}
+1&2&3&4\\
+2&1&1&0\\
+2&3&4&5\\
+0&1&1&2
+\end{pmatrix},
+\]
+$A_{ij}$ 是矩阵 $A$ 的 $(i,j)$ 元的代数余子式。求 $A_{21}+A_{22}+A_{23}+A_{24}$。
+
+五、（15分）设 $A$ 是 $n$ 阶方阵，$A^*$ 是 $A$ 的伴随矩阵。证明
+\[
+r(A^*)=
+\begin{cases}
+n,&r(A)=n,\\
+1,&r(A)=n-1,\\
+0,&r(A)\leq n-2.
+\end{cases}
+\]
+
+六、（15分）求下述方程组的解：
+\[
+\begin{cases}
+x_1+x_2+x_3+x_4=1,\\
+x_1+2x_2+4x_3+8x_4=1,\\
+x_1+3x_2+9x_3+27x_4=1,\\
+x_1+4x_2+16x_3+64x_4=1.
+\end{cases}
+\]
+\end{document}
